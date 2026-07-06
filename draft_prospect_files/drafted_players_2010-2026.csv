@@ -1,0 +1,1014 @@
+player_id,player_name,draft_year,draft_pick,college
+1,John Wall,2010,1,Kentucky
+2,Evan Turner,2010,2,Ohio State
+3,Derrick Favors,2010,3,Georgia Tech
+4,Wesley Johnson,2010,4,Syracuse
+5,DeMarcus Cousins,2010,5,Kentucky
+6,Ekpe Udoh,2010,6,Baylor
+7,Greg Monroe,2010,7,Georgetown
+8,Al-Farouq Aminu,2010,8,Wake Forest
+9,Gordon Hayward,2010,9,Butler
+10,Paul George,2010,10,Fresno State
+11,Cole Aldrich,2010,11,Kansas
+12,Xavier Henry,2010,12,Kansas
+13,Ed Davis,2010,13,UNC
+14,Patrick Patterson,2010,14,Kentucky
+15,Larry Sanders,2010,15,VCU
+16,Luke Babbitt,2010,16,Nevada
+17,Kevin Séraphin,2010,17,
+18,Eric Bledsoe,2010,18,Kentucky
+19,Avery Bradley,2010,19,Texas
+20,James Anderson,2010,20,Oklahoma State
+21,Craig Brackins,2010,21,Iowa State
+22,Elliot Williams,2010,22,Memphis
+23,Trevor Booker,2010,23,Clemson
+24,Damion James,2010,24,Texas
+25,Dominique Jones,2010,25,South Florida
+26,Quincy Pondexter,2010,26,Washington
+27,Jordan Crawford,2010,27,Xavier
+28,Greivis Vásquez,2010,28,Maryland
+29,Daniel Orton,2010,29,Kentucky
+30,Lazar Hayward,2010,30,Marquette
+31,Tibor Pleiß,2010,31,
+32,Dexter Pittman,2010,32,Texas
+33,Hassan Whiteside,2010,33,Marshall
+34,Armon Johnson,2010,34,Nevada
+35,Nemanja Bjelica,2010,35,
+36,Terrico White,2010,36,Ole Miss
+37,Darington Hobson,2010,37,New Mexico
+38,Andy Rautins,2010,38,Syracuse
+39,Landry Fields,2010,39,Stanford
+40,Lance Stephenson,2010,40,Cincinnati
+41,Jarvis Varnado,2010,41,Mississippi State
+42,Da'Sean Butler,2010,42,West Virginia
+43,Devin Ebanks,2010,43,West Virginia
+44,Jerome Jordan,2010,44,Tulsa
+45,Paulão Prestes,2010,45,
+46,Gani Lawal,2010,46,Georgia Tech
+47,Tiny Gallon,2010,47,Oklahoma
+48,Latavious Williams,2010,48,
+49,Ryan Richards,2010,49,
+50,Solomon Alabi,2010,50,Florida State
+51,Magnum Rolle,2010,51,Louisiana Tech
+52,Luke Harangody,2010,52,Notre Dame
+53,Pape Sy,2010,53,
+54,Willie Warren,2010,54,Oklahoma
+55,Jeremy Evans,2010,55,Western Kentucky
+56,Hamady N'Diaye,2010,56,Rutgers University
+57,Ryan Reid,2010,57,Florida State
+58,Derrick Caracter,2010,58,Texas-El Paso
+59,Stanley Robinson,2010,59,UConn
+60,Dwayne Collins,2010,60,Miami (FL)
+1,Kyrie Irving,2011,1,Duke
+2,Derrick Williams,2011,2,Arizona
+3,Enes Freedom,2011,3,
+4,Tristan Thompson,2011,4,Texas
+5,Jonas Valančiūnas,2011,5,
+6,Jan Veselý,2011,6,
+7,Bismack Biyombo,2011,7,
+8,Brandon Knight,2011,8,Kentucky
+9,Kemba Walker,2011,9,UConn
+10,Jimmer Fredette,2011,10,BYU
+11,Klay Thompson,2011,11,Washington State
+12,Alec Burks,2011,12,Colorado
+13,Markieff Morris,2011,13,Kansas
+14,Marcus Morris,2011,14,Kansas
+15,Kawhi Leonard,2011,15,San Diego State
+16,Nikola Vučević,2011,16,USC
+17,Iman Shumpert,2011,17,Georgia Tech
+18,Chris Singleton,2011,18,Florida State
+19,Tobias Harris,2011,19,Tennessee
+20,Donatas Motiejūnas,2011,20,
+21,Nolan Smith,2011,21,Duke
+22,Kenneth Faried,2011,22,Morehead State University
+23,Nikola Mirotić,2011,23,
+24,Reggie Jackson,2011,24,Boston College
+25,MarShon Brooks,2011,25,Providence
+26,Jordan Hamilton,2011,26,Texas
+27,JaJuan Johnson,2011,27,Purdue
+28,Norris Cole,2011,28,Cleveland State University
+29,Cory Joseph,2011,29,Texas
+30,Jimmy Butler,2011,30,Marquette
+31,Bojan Bogdanović,2011,31,
+32,Justin Harper,2011,32,Richmond
+33,Kyle Singler,2011,33,Duke
+34,Shelvin Mack,2011,34,Butler
+35,Tyler Honeycutt,2011,35,UCLA
+36,Jordan Williams,2011,36,Maryland
+37,Trey Thompkins,2011,37,Georgia
+38,Chandler Parsons,2011,38,Florida
+39,Jeremy Tyler,2011,39,
+40,Jon Leuer,2011,40,Wisconsin
+41,Darius Morris,2011,41,Michigan
+42,Dāvis Bertāns,2011,42,
+43,Malcolm Lee,2011,43,UCLA
+44,Charles Jenkins,2011,44,Hofstra
+45,Josh Harrellson,2011,45,Kentucky
+46,Andrew Goudelock,2011,46,College of Charleston
+47,Travis Leslie,2011,47,Georgia
+48,Keith Benson,2011,48,Oakland
+49,Josh Selby,2011,49,Kansas
+50,Lavoy Allen,2011,50,Temple
+51,Jon Diebler,2011,51,Ohio State
+52,Vernon Macklin,2011,52,Florida
+53,DeAndre Liggins,2011,53,Kentucky
+54,Milan Mačvan,2011,54,
+55,E'Twaun Moore,2011,55,Purdue
+56,Chukwudiebere Maduabum,2011,56,
+57,Tanguy Ngombo,2011,57,
+58,Ater Majok,2011,58,
+59,Ádám Hanga,2011,59,
+60,Isaiah Thomas,2011,60,Washington
+1,Anthony Davis,2012,1,Kentucky
+2,Michael Kidd-Gilchrist,2012,2,Kentucky
+3,Bradley Beal,2012,3,Florida
+4,Dion Waiters,2012,4,Syracuse
+5,Thomas Robinson,2012,5,Kansas
+6,Damian Lillard,2012,6,Weber State
+7,Harrison Barnes,2012,7,UNC
+8,Terrence Ross,2012,8,Washington
+9,Andre Drummond,2012,9,UConn
+10,Austin Rivers,2012,10,Duke
+11,Meyers Leonard,2012,11,Illinois
+12,Jeremy Lamb,2012,12,UConn
+13,Kendall Marshall,2012,13,UNC
+14,John Henson,2012,14,UNC
+15,Maurice Harkless,2012,15,St. John's
+16,Royce White,2012,16,Iowa State
+17,Tyler Zeller,2012,17,UNC
+18,Terrence Jones,2012,18,Kentucky
+19,Andrew Nicholson,2012,19,St. Bonaventure
+20,Evan Fournier,2012,20,
+21,Jared Sullinger,2012,21,Ohio State
+22,Fab Melo,2012,22,Syracuse
+23,John Jenkins,2012,23,Vanderbilt
+24,Jared Cunningham,2012,24,Oregon State
+25,Tony Wroten,2012,25,Washington
+26,Miles Plumlee,2012,26,Duke
+27,Arnett Moultrie,2012,27,Mississippi State
+28,Perry Jones,2012,28,Baylor
+29,Marquis Teague,2012,29,Kentucky
+30,Festus Ezeli,2012,30,Vanderbilt
+31,Jeff Taylor,2012,31,Vanderbilt
+32,Tomáš Satoranský,2012,32,
+33,Bernard James,2012,33,Florida State
+34,Jae Crowder,2012,34,Marquette
+35,Draymond Green,2012,35,Michigan State
+36,Orlando Johnson,2012,36,UC Santa Barbara
+37,Quincy Acy,2012,37,Baylor
+38,Quincy Miller,2012,38,Baylor
+39,Khris Middleton,2012,39,Texas A&M
+40,Will Barton,2012,40,Memphis
+41,Tyshawn Taylor,2012,41,Kansas
+42,Doron Lamb,2012,42,Kentucky
+43,Mike Scott,2012,43,Virginia
+44,Kim English,2012,44,Missouri
+45,Justin Hamilton,2012,45,LSU
+46,Darius Miller,2012,46,Kentucky
+47,Kevin Murphy,2012,47,Tennessee Technological University
+48,Kostas Papanikolaou,2012,48,
+49,Kyle O'Quinn,2012,49,Norfolk State
+50,İzzet Türkyılmaz,2012,50,
+51,Kris Joseph,2012,51,Syracuse
+52,Ognjen Kuzmić,2012,52,
+53,Furkan Aldemir,2012,53,
+54,Tornike Shengelia,2012,54,
+55,Darius Johnson-Odom,2012,55,Marquette
+56,Tomislav Zubčić,2012,56,
+57,İlkan Karaman,2012,57,
+58,Robbie Hummel,2012,58,Purdue
+59,Marcus Denmon,2012,59,Missouri
+60,Robert Sacre,2012,60,Gonzaga
+1,Anthony Bennett,2013,1,UNLV
+2,Victor Oladipo,2013,2,Indiana
+3,Otto Porter Jr.,2013,3,Georgetown
+4,Cody Zeller,2013,4,Indiana
+5,Alex Len,2013,5,Maryland
+6,Nerlens Noel,2013,6,Kentucky
+7,Ben McLemore,2013,7,Kansas
+8,Kentavious Caldwell-Pope,2013,8,Georgia
+9,Trey Burke,2013,9,Michigan
+10,CJ McCollum,2013,10,Lehigh
+11,Michael Carter-Williams,2013,11,Syracuse
+12,Steven Adams,2013,12,Pitt
+13,Kelly Olynyk,2013,13,Gonzaga
+14,Shabazz Muhammad,2013,14,UCLA
+15,Giannis Antetokounmpo,2013,15,
+16,Lucas Nogueira,2013,16,
+17,Dennis Schröder,2013,17,
+18,Shane Larkin,2013,18,Miami (FL)
+19,Sergey Karasev,2013,19,
+20,Tony Snell,2013,20,New Mexico
+21,Gorgui Dieng,2013,21,Louisville
+22,Mason Plumlee,2013,22,Duke
+23,Solomon Hill,2013,23,Arizona
+24,Tim Hardaway Jr.,2013,24,Michigan
+25,Reggie Bullock,2013,25,UNC
+26,Andre Roberson,2013,26,Colorado
+27,Rudy Gobert,2013,27,
+28,Livio Jean-Charles,2013,28,
+29,Archie Goodwin,2013,29,Kentucky
+30,Nemanja Nedović,2013,30,
+31,Allen Crabbe,2013,31,California
+32,Álex Abrines,2013,32,
+33,Carrick Felix,2013,33,Arizona State
+34,Isaiah Canaan,2013,34,Murray State
+35,Glen Rice Jr.,2013,35,Georgia Tech
+36,Ray McCallum,2013,36,Detroit Mercy
+37,Tony Mitchell,2013,37,University of North Texas
+38,Nate Wolters,2013,38,South Dakota State
+39,Jeff Withey,2013,39,Kansas
+40,Grant Jerrett,2013,40,Arizona
+41,Jamaal Franklin,2013,41,San Diego State
+42,Pierre Jackson,2013,42,Baylor
+43,Ricky Ledo,2013,43,Providence
+44,Mike Muscala,2013,44,Bucknell
+45,Marko Todorović,2013,45,
+46,Erick Green,2013,46,Virginia Tech
+47,Raul Neto,2013,47,
+48,Ryan Kelly,2013,48,Duke
+49,Erik Murphy,2013,49,Florida
+50,James Ennis III,2013,50,Cal State Long Beach
+51,Romero Osby,2013,51,Oklahoma
+52,Lorenzo Brown,2013,52,NC State
+53,Colton Iverson,2013,53,Colorado State
+54,Arsalan Kazemi,2013,54,Oregon
+55,Joffrey Lauvergne,2013,55,
+56,Peyton Siva,2013,56,Louisville
+57,Alex Oriakhi,2013,57,Missouri
+58,Deshaun Thomas,2013,58,Ohio State
+59,Bojan Dubljević,2013,59,
+60,Jānis Timma,2013,60,
+1,Andrew Wiggins,2014,1,Kansas
+2,Jabari Parker,2014,2,Duke
+3,Joel Embiid,2014,3,Kansas
+4,Aaron Gordon,2014,4,Arizona
+5,Danté Exum,2014,5,
+6,Marcus Smart,2014,6,Oklahoma State
+7,Julius Randle,2014,7,Kentucky
+8,Nik Stauskas,2014,8,Michigan
+9,Noah Vonleh,2014,9,Indiana
+10,Elfrid Payton,2014,10,Louisiana
+11,Doug McDermott,2014,11,Creighton
+12,Dario Šarić,2014,12,
+13,Zach LaVine,2014,13,UCLA
+14,T.J. Warren,2014,14,NC State
+15,Adreian Payne,2014,15,Michigan State
+16,Jusuf Nurkić,2014,16,
+17,James Young,2014,17,Kentucky
+18,Tyler Ennis,2014,18,Syracuse
+19,Gary Harris,2014,19,Michigan State
+20,Bruno Caboclo,2014,20,
+21,Mitch McGary,2014,21,Michigan
+22,Jordan Adams,2014,22,UCLA
+23,Rodney Hood,2014,23,Duke
+24,Shabazz Napier,2014,24,UConn
+25,Clint Capela,2014,25,
+26,P.J. Hairston,2014,26,UNC
+27,Bogdan Bogdanović,2014,27,
+28,C.J. Wilcox,2014,28,Washington
+29,Josh Huestis,2014,29,Stanford
+30,Kyle Anderson,2014,30,UCLA
+31,Damien Inglis,2014,31,
+32,K.J. McDaniels,2014,32,Clemson
+33,Joe Harris,2014,33,Virginia
+34,Cleanthony Early,2014,34,Wichita State
+35,Jarnell Stokes,2014,35,Tennessee
+36,Johnny O'Bryant,2014,36,LSU
+37,DeAndre Daniels,2014,37,UConn
+38,Spencer Dinwiddie,2014,38,Colorado
+39,Jerami Grant,2014,39,Syracuse
+40,Glenn Robinson III,2014,40,Michigan
+41,Nikola Jokić,2014,41,
+42,Nick Johnson,2014,42,Arizona
+43,Edy Tavares,2014,43,
+44,Markel Brown,2014,44,Oklahoma State
+45,Dwight Powell,2014,45,Stanford
+46,Jordan Clarkson,2014,46,Missouri
+47,Russ Smith,2014,47,Louisville
+48,Lamar Patterson,2014,48,Pitt
+49,Cameron Bairstow,2014,49,New Mexico
+50,Alec Brown,2014,50,Green Bay
+51,Thanasis Antetokounmpo,2014,51,
+52,Vasilije Micić,2014,52,
+53,Alessandro Gentile,2014,53,
+54,Nemanja Dangubić,2014,54,
+55,Semaj Christon,2014,55,Xavier
+56,Devyn Marble,2014,56,Iowa
+57,Louis Labeyrie,2014,57,
+58,Jordan McRae,2014,58,Tennessee
+59,Xavier Thames,2014,59,San Diego State
+60,Cory Jefferson,2014,60,Baylor
+1,Karl-Anthony Towns,2015,1,Kentucky
+2,D'Angelo Russell,2015,2,Ohio State
+3,Jahlil Okafor,2015,3,Duke
+4,Kristaps Porziņģis,2015,4,
+5,Mario Hezonja,2015,5,
+6,Willie Cauley-Stein,2015,6,Kentucky
+7,Emmanuel Mudiay,2015,7,
+8,Stanley Johnson,2015,8,Arizona
+9,Frank Kaminsky,2015,9,Wisconsin
+10,Justise Winslow,2015,10,Duke
+11,Myles Turner,2015,11,Texas
+12,Trey Lyles,2015,12,Kentucky
+13,Devin Booker,2015,13,Kentucky
+14,Cameron Payne,2015,14,Murray State
+15,Kelly Oubre Jr.,2015,15,Kansas
+16,Terry Rozier,2015,16,Louisville
+17,Rashad Vaughn,2015,17,UNLV
+18,Sam Dekker,2015,18,Wisconsin
+19,Jerian Grant,2015,19,Notre Dame
+20,Delon Wright,2015,20,Utah
+21,Justin Anderson,2015,21,Virginia
+22,Bobby Portis,2015,22,Arkansas
+23,Rondae Hollis-Jefferson,2015,23,Arizona
+24,Tyus Jones,2015,24,Duke
+25,Jarell Martin,2015,25,LSU
+26,Nikola Milutinov,2015,26,
+27,Larry Nance Jr.,2015,27,Wyoming
+28,R.J. Hunter,2015,28,Georgia State University
+29,Chris McCullough,2015,29,Syracuse
+30,Kevon Looney,2015,30,UCLA
+31,Cedi Osman,2015,31,
+32,Montrezl Harrell,2015,32,Louisville
+33,Jordan Mickey,2015,33,LSU
+34,Anthony Brown,2015,34,Stanford
+35,Willy Hernangómez,2015,35,
+36,Rakeem Christmas,2015,36,Syracuse
+37,Richaun Holmes,2015,37,Bowling Green
+38,Darrun Hilliard,2015,38,Villanova
+39,Juan Pablo Vaulet,2015,39,
+40,Josh Richardson,2015,40,Tennessee
+41,Pat Connaughton,2015,41,Notre Dame
+42,Olivier Hanlan,2015,42,Boston College
+43,Joe Young,2015,43,Oregon
+44,Andrew Harrison,2015,44,Kentucky
+45,Marcus Thornton,2015,45,William & Mary
+46,Norman Powell,2015,46,UCLA
+47,Artūras Gudaitis,2015,47,
+48,Dakari Johnson,2015,48,Kentucky
+49,Aaron White,2015,49,Iowa
+50,Marcus Eriksson,2015,50,
+51,Tyler Harvey,2015,51,Eastern Washington
+52,Satnam Singh,2015,52,
+53,Sir'Dominic Pointer,2015,53,St. John's
+54,Dani Díez,2015,54,
+55,Cady Lalanne,2015,55,UMass
+56,Branden Dawson,2015,56,Michigan State
+57,Nikola Radičević,2015,57,
+58,J.P. Tokoto,2015,58,UNC
+59,Dimitrios Agravanis,2015,59,
+60,Luka Mitrović,2015,60,
+1,Ben Simmons,2016,1,LSU
+2,Brandon Ingram,2016,2,Duke
+3,Jaylen Brown,2016,3,California
+4,Dragan Bender,2016,4,
+5,Kris Dunn,2016,5,Providence
+6,Buddy Hield,2016,6,Oklahoma
+7,Jamal Murray,2016,7,Kentucky
+8,Marquese Chriss,2016,8,Washington
+9,Jakob Poeltl,2016,9,Utah
+10,Thon Maker,2016,10,
+11,Domantas Sabonis,2016,11,Gonzaga
+12,Taurean Prince,2016,12,Baylor
+13,Georgios Papagiannis,2016,13,
+14,Denzel Valentine,2016,14,Michigan State
+15,Juancho Hernangómez,2016,15,
+16,Guerschon Yabusele,2016,16,
+17,Wade Baldwin,2016,17,Vanderbilt
+18,Henry Ellenson,2016,18,Marquette
+19,Malik Beasley,2016,19,Florida State
+20,Caris LeVert,2016,20,Michigan
+21,DeAndre' Bembry,2016,21,Saint Joseph's
+22,Malachi Richardson,2016,22,Syracuse
+23,Ante Žižić,2016,23,
+24,Timothé Luwawu-Cabarrot,2016,24,
+25,Brice Johnson,2016,25,UNC
+26,Furkan Korkmaz,2016,26,
+27,Pascal Siakam,2016,27,New Mexico State
+28,Skal Labissière,2016,28,Kentucky
+29,Dejounte Murray,2016,29,Washington
+30,Damian Jones,2016,30,Vanderbilt
+31,Deyonta Davis,2016,31,Michigan State
+32,Ivica Zubac,2016,32,
+33,Cheick Diallo,2016,33,Kansas
+34,Tyler Ulis,2016,34,Kentucky
+35,Rade Zagorac,2016,35,
+36,Malcolm Brogdon,2016,36,Virginia
+37,Chinanu Onuaku,2016,37,Louisville
+38,Patrick McCaw,2016,38,UNLV
+39,David Michineau,2016,39,
+40,Diamond Stone,2016,40,Maryland
+41,Stephen Zimmerman,2016,41,UNLV
+42,Isaiah Whitehead,2016,42,Seton Hall
+43,Zhou Qi,2016,43,
+44,Isaïa Cordinier,2016,44,
+45,Demetrius Jackson,2016,45,Notre Dame
+46,A.J. Hammons,2016,46,Purdue
+47,Jake Layman,2016,47,Maryland
+48,Paul Zipser,2016,48,
+49,Michael Gbinije,2016,49,Syracuse
+50,Georges Niang,2016,50,Iowa State
+51,Ben Bentil,2016,51,Providence
+52,Joel Bolomboy,2016,52,Weber State
+53,Petr Cornelie,2016,53,
+54,Kay Felder,2016,54,Oakland
+55,Marcus Paige,2016,55,UNC
+56,Daniel Hamilton,2016,56,UConn
+57,Wang Zhelin,2016,57,
+58,Abdel Nader,2016,58,Iowa State
+59,Isaiah Cousins,2016,59,Oklahoma
+60,Tyrone Wallace,2016,60,California
+1,Markelle Fultz,2017,1,Washington
+2,Lonzo Ball,2017,2,UCLA
+3,Jayson Tatum,2017,3,Duke
+4,Josh Jackson,2017,4,Kansas
+5,De'Aaron Fox,2017,5,Kentucky
+6,Jonathan Isaac,2017,6,Florida State
+7,Lauri Markkanen,2017,7,Arizona
+8,Frank Ntilikina,2017,8,
+9,Dennis Smith Jr.,2017,9,NC State
+10,Zach Collins,2017,10,Gonzaga
+11,Malik Monk,2017,11,Kentucky
+12,Luke Kennard,2017,12,Duke
+13,Donovan Mitchell,2017,13,Louisville
+14,Bam Adebayo,2017,14,Kentucky
+15,Justin Jackson,2017,15,UNC
+16,Justin Patton,2017,16,Creighton
+17,D.J. Wilson,2017,17,Michigan
+18,T.J. Leaf,2017,18,UCLA
+19,John Collins,2017,19,Wake Forest
+20,Harry Giles,2017,20,Duke
+21,Terrance Ferguson,2017,21,
+22,Jarrett Allen,2017,22,Texas
+23,OG Anunoby,2017,23,Indiana
+24,Tyler Lydon,2017,24,Syracuse
+25,Anžejs Pasečņiks,2017,25,
+26,Caleb Swanigan,2017,26,Purdue
+27,Kyle Kuzma,2017,27,Utah
+28,Tony Bradley,2017,28,UNC
+29,Derrick White,2017,29,Colorado
+30,Josh Hart,2017,30,Villanova
+31,Frank Jackson,2017,31,Duke
+32,Davon Reed,2017,32,Miami (FL)
+33,Wes Iwundu,2017,33,Kansas State
+34,Frank Mason III,2017,34,Kansas
+35,Ivan Rabb,2017,35,California
+36,Jonah Bolden,2017,36,
+37,Semi Ojeleye,2017,37,SMU
+38,Jordan Bell,2017,38,Oregon
+39,Jawun Evans,2017,39,Oklahoma State
+40,Dwayne Bacon,2017,40,Florida State
+41,Tyler Dorsey,2017,41,Oregon
+42,Thomas Bryant,2017,42,Indiana
+43,Isaiah Hartenstein,2017,43,
+44,Damyean Dotson,2017,44,Oregon
+45,Dillon Brooks,2017,45,Oregon
+46,Sterling Brown,2017,46,SMU
+47,Ike Anigbogu,2017,47,UCLA
+48,Sindarius Thornwell,2017,48,South Carolina
+49,Vlatko Čančar,2017,49,
+50,Mathias Lessort,2017,50,
+51,Monte Morris,2017,51,Iowa State
+52,Edmond Sumner,2017,52,Xavier
+53,Kadeem Allen,2017,53,Arizona
+54,Alec Peters,2017,54,Valparaiso
+55,Nigel Williams-Goss,2017,55,Gonzaga
+56,Jabari Bird,2017,56,California
+57,Sasha Vezenkov,2017,57,
+58,Ognjen Jaramaz,2017,58,
+59,Jaron Blossomgame,2017,59,Clemson
+60,Alpha Kaba,2017,60,
+1,Deandre Ayton,2018,1,Arizona
+2,Marvin Bagley III,2018,2,Duke
+3,Luka Dončić,2018,3,
+4,Jaren Jackson Jr.,2018,4,Michigan State
+5,Trae Young,2018,5,Oklahoma
+6,Mo Bamba,2018,6,Texas
+7,Wendell Carter Jr.,2018,7,Duke
+8,Collin Sexton,2018,8,Alabama
+9,Kevin Knox,2018,9,Kentucky
+10,Mikal Bridges,2018,10,Villanova
+11,Shai Gilgeous-Alexander,2018,11,Kentucky
+12,Miles Bridges,2018,12,Michigan State
+13,Jerome Robinson,2018,13,Boston College
+14,Michael Porter Jr.,2018,14,Missouri
+15,Troy Brown Jr.,2018,15,Oregon
+16,Zhaire Smith,2018,16,Texas Tech
+17,Donte DiVincenzo,2018,17,Villanova
+18,Lonnie Walker IV,2018,18,Miami (FL)
+19,Kevin Huerter,2018,19,Maryland
+20,Josh Okogie,2018,20,Georgia Tech
+21,Grayson Allen,2018,21,Duke
+22,Chandler Hutchison,2018,22,Boise State
+23,Aaron Holiday,2018,23,UCLA
+24,Anfernee Simons,2018,24,
+25,Moritz Wagner,2018,25,Michigan
+26,Landry Shamet,2018,26,Wichita State
+27,Robert Williams,2018,27,Texas A&M
+28,Jacob Evans,2018,28,Cincinnati
+29,Džanan Musa,2018,29,
+30,Omari Spellman,2018,30,Villanova
+31,Elie Okobo,2018,31,
+32,Jevon Carter,2018,32,West Virginia
+33,Jalen Brunson,2018,33,Villanova
+34,Devonte' Graham,2018,34,Kansas
+35,Melvin Frazier,2018,35,Tulane
+36,Mitchell Robinson,2018,36,
+37,Gary Trent Jr.,2018,37,Duke
+38,Khyri Thomas,2018,38,Creighton
+39,Isaac Bonga,2018,39,
+40,Rodions Kurucs,2018,40,
+41,Jarred Vanderbilt,2018,41,Kentucky
+42,Bruce Brown,2018,42,Miami (FL)
+43,Justin Jackson,2018,43,Maryland
+44,Issuf Sanon,2018,44,
+45,Hamidou Diallo,2018,45,Kentucky
+46,De'Anthony Melton,2018,46,USC
+47,Svi Mykhailiuk,2018,47,Kansas
+48,Keita Bates-Diop,2018,48,Ohio State
+49,Chimezie Metu,2018,49,USC
+50,Alize Johnson,2018,50,Missouri State
+51,Tony Carr,2018,51,Penn State
+52,Vince Edwards,2018,52,Purdue
+53,Devon Hall,2018,53,Virginia
+54,Shake Milton,2018,54,SMU
+55,Arnoldas Kulboka,2018,55,
+56,Ray Spalding,2018,56,Louisville
+57,Kevin Hervey,2018,57,UT Arlington
+58,Thomas Welsh,2018,58,UCLA
+59,George King,2018,59,Colorado
+60,Kostas Antetokounmpo,2018,60,Dayton
+1,Zion Williamson,2019,1,Duke
+2,Ja Morant,2019,2,Murray State
+3,RJ Barrett,2019,3,Duke
+4,De'Andre Hunter,2019,4,Virginia
+5,Darius Garland,2019,5,Vanderbilt
+6,Jarrett Culver,2019,6,Texas Tech
+7,Coby White,2019,7,UNC
+8,Jaxson Hayes,2019,8,Texas
+9,Rui Hachimura,2019,9,Gonzaga
+10,Cam Reddish,2019,10,Duke
+11,Cameron Johnson,2019,11,UNC
+12,P.J. Washington,2019,12,Kentucky
+13,Tyler Herro,2019,13,Kentucky
+14,Romeo Langford,2019,14,Indiana
+15,Sekou Doumbouya,2019,15,
+16,Chuma Okeke,2019,16,Auburn
+17,Nickeil Alexander-Walker,2019,17,Virginia Tech
+18,Goga Bitadze,2019,18,
+19,Luka Šamanić,2019,19,
+20,Matisse Thybulle,2019,20,Washington
+21,Brandon Clarke,2019,21,Gonzaga
+22,Grant Williams,2019,22,Tennessee
+23,Darius Bazley,2019,23,
+24,Ty Jerome,2019,24,Virginia
+25,Nassir Little,2019,25,UNC
+26,Dylan Windler,2019,26,Belmont
+27,Mfiondu Kabengele,2019,27,Florida State
+28,Jordan Poole,2019,28,Michigan
+29,Keldon Johnson,2019,29,Kentucky
+30,Kevin Porter Jr.,2019,30,USC
+31,Nic Claxton,2019,31,Georgia
+32,KZ Okpala,2019,32,Stanford
+33,Carsen Edwards,2019,33,Purdue
+34,Bruno Fernando,2019,34,Maryland
+35,Didi Louzada,2019,35,
+36,Cody Martin,2019,36,Nevada
+37,Deividas Sirvydis,2019,37,
+38,Daniel Gafford,2019,38,Arkansas
+39,Alen Smailagić,2019,39,
+40,Justin James,2019,40,Wyoming
+41,Eric Paschall,2019,41,Villanova
+42,Admiral Schofield,2019,42,Tennessee
+43,Jaylen Nowell,2019,43,Washington
+44,Bol Bol,2019,44,Oregon
+45,Isaiah Roby,2019,45,Nebraska
+46,Talen Horton-Tucker,2019,46,Iowa State
+47,Ignas Brazdeikis,2019,47,Michigan
+48,Terance Mann,2019,48,Florida State
+49,Quinndary Weatherspoon,2019,49,Mississippi State
+50,Jarrell Brantley,2019,50,College of Charleston
+51,Tremont Waters,2019,51,LSU
+52,Jalen McDaniels,2019,52,San Diego State
+53,Justin Wright-Foreman,2019,53,Hofstra
+54,Marial Shayok,2019,54,Iowa State
+55,Kyle Guy,2019,55,Virginia
+56,Jaylen Hands,2019,56,UCLA
+57,Jordan Bone,2019,57,Tennessee
+58,Miye Oni,2019,58,Yale
+59,Dewan Hernandez,2019,59,Miami (FL)
+60,Vanja Marinković,2019,60,
+1,Anthony Edwards,2020,1,Georgia
+2,James Wiseman,2020,2,Memphis
+3,LaMelo Ball,2020,3,
+4,Patrick Williams,2020,4,Florida State
+5,Isaac Okoro,2020,5,Auburn
+6,Onyeka Okongwu,2020,6,USC
+7,Killian Hayes,2020,7,
+8,Obi Toppin,2020,8,Dayton
+9,Deni Avdija,2020,9,
+10,Jalen Smith,2020,10,Maryland
+11,Devin Vassell,2020,11,Florida State
+12,Tyrese Haliburton,2020,12,Iowa State
+13,Kira Lewis Jr.,2020,13,Alabama
+14,Aaron Nesmith,2020,14,Vanderbilt
+15,Cole Anthony,2020,15,UNC
+16,Isaiah Stewart,2020,16,Washington
+17,Aleksej Pokusevski,2020,17,
+18,Josh Green,2020,18,Arizona
+19,Saddiq Bey,2020,19,Villanova
+20,Precious Achiuwa,2020,20,Memphis
+21,Tyrese Maxey,2020,21,Kentucky
+22,Zeke Nnaji,2020,22,Arizona
+23,Leandro Bolmaro,2020,23,
+24,R.J. Hampton,2020,24,
+25,Immanuel Quickley,2020,25,Kentucky
+26,Payton Pritchard,2020,26,Oregon
+27,Udoka Azubuike,2020,27,Kansas
+28,Jaden McDaniels,2020,28,Washington
+29,Malachi Flynn,2020,29,San Diego State
+30,Desmond Bane,2020,30,TCU
+31,Tyrell Terry,2020,31,Stanford
+32,Vernon Carey Jr.,2020,32,Duke
+33,Daniel Oturu,2020,33,Minnesota
+34,Théo Maledon,2020,34,
+35,Xavier Tillman Sr.,2020,35,Michigan State
+36,Tyler Bey,2020,36,Colorado
+37,Vít Krejčí,2020,37,
+38,Saben Lee,2020,38,Vanderbilt
+39,Elijah Hughes,2020,39,Syracuse
+40,Robert Woodard II,2020,40,Mississippi State
+41,Tre Jones,2020,41,Duke
+42,Nick Richards,2020,42,Kentucky
+43,Jahmi'us Ramsey,2020,43,Texas Tech
+44,Marko Simonovic,2020,44,
+45,Jordan Nwora,2020,45,Louisville
+46,CJ Elleby,2020,46,Washington State
+47,Yam Madar,2020,47,
+48,Nico Mannion,2020,48,Arizona
+49,Isaiah Joe,2020,49,Arkansas
+50,Skylar Mays,2020,50,LSU
+51,Justinian Jessup,2020,51,Boise State
+52,KJ Martin,2020,52,
+53,Cassius Winston,2020,53,Michigan State
+54,Cassius Stanley,2020,54,Duke
+55,Jay Scrubb,2020,55,John A. Logan College
+56,Grant Riller,2020,56,College of Charleston
+57,Reggie Perry,2020,57,Mississippi State
+58,Paul Reed,2020,58,DePaul
+59,Jalen Harris,2020,59,Nevada
+60,Sam Merrill,2020,60,Utah State University
+1,Cade Cunningham,2021,1,Oklahoma State
+2,Jalen Green,2021,2,
+3,Evan Mobley,2021,3,USC
+4,Scottie Barnes,2021,4,Florida State
+5,Jalen Suggs,2021,5,Gonzaga
+6,Josh Giddey,2021,6,
+7,Jonathan Kuminga,2021,7,
+8,Franz Wagner,2021,8,Michigan
+9,Davion Mitchell,2021,9,Baylor
+10,Ziaire Williams,2021,10,Stanford
+11,James Bouknight,2021,11,UConn
+12,Joshua Primo,2021,12,Alabama
+13,Chris Duarte,2021,13,Oregon
+14,Moses Moody,2021,14,Arkansas
+15,Corey Kispert,2021,15,Gonzaga
+16,Alperen Şengün,2021,16,
+17,Trey Murphy III,2021,17,Virginia
+18,Tre Mann,2021,18,Florida
+19,Kai Jones,2021,19,Texas
+20,Jalen Johnson,2021,20,Duke
+21,Keon Johnson,2021,21,Tennessee
+22,Isaiah Jackson,2021,22,Kentucky
+23,Usman Garuba,2021,23,
+24,Josh Christopher,2021,24,Arizona State
+25,Quentin Grimes,2021,25,Houston
+26,Bones Hyland,2021,26,VCU
+27,Cam Thomas,2021,27,LSU
+28,Jaden Springer,2021,28,Tennessee
+29,Day'Ron Sharpe,2021,29,UNC
+30,Santi Aldama,2021,30,Loyola (MD)
+31,Isaiah Todd,2021,31,
+32,Jeremiah Robinson-Earl,2021,32,Villanova
+33,Jason Preston,2021,33,Ohio University
+34,Rokas Jokubaitis,2021,34,
+35,Herbert Jones,2021,35,Alabama
+36,Miles McBride,2021,36,West Virginia
+37,JT Thor,2021,37,Auburn
+38,Ayo Dosunmu,2021,38,Illinois
+39,Neemias Queta,2021,39,Utah State University
+40,Jared Butler,2021,40,Baylor
+41,Joe Wieskamp,2021,41,Iowa
+42,Isaiah Livers,2021,42,Michigan
+43,Greg Brown III,2021,43,Texas
+44,Kessler Edwards,2021,44,Pepperdine
+45,Juhann Begarin,2021,45,
+46,Dalano Banton,2021,46,Nebraska
+47,David Johnson,2021,47,Louisville
+48,Sharife Cooper,2021,48,Auburn
+49,Marcus Zegarowski,2021,49,Creighton
+50,Filip Petrušev,2021,50,Gonzaga
+51,Brandon Boston Jr.,2021,51,Kentucky
+52,Luka Garza,2021,52,Iowa
+53,Charles Bassey,2021,53,Western Kentucky
+54,Sandro Mamukelashvili,2021,54,Seton Hall
+55,Aaron Wiggins,2021,55,Maryland
+56,Scottie Lewis,2021,56,Florida
+57,Balša Koprivica,2021,57,Florida State
+58,Jericho Sims,2021,58,Texas
+59,RaiQuan Gray,2021,59,Florida State
+60,Georgios Kalaitzakis,2021,60,
+1,Paolo Banchero,2022,1,Duke
+2,Chet Holmgren,2022,2,Gonzaga
+3,Jabari Smith Jr.,2022,3,Auburn
+4,Keegan Murray,2022,4,Iowa
+5,Jaden Ivey,2022,5,Purdue
+6,Bennedict Mathurin,2022,6,Arizona
+7,Shaedon Sharpe,2022,7,Kentucky
+8,Dyson Daniels,2022,8,
+9,Jeremy Sochan,2022,9,Baylor
+10,Johnny Davis,2022,10,Wisconsin
+11,Ousmane Dieng,2022,11,
+12,Jalen Williams,2022,12,Santa Clara
+13,Jalen Duren,2022,13,Memphis
+14,Ochai Agbaji,2022,14,Kansas
+15,Mark Williams,2022,15,Duke
+16,AJ Griffin,2022,16,Duke
+17,Tari Eason,2022,17,LSU
+18,Dalen Terry,2022,18,Arizona
+19,Jake LaRavia,2022,19,Wake Forest
+20,Malaki Branham,2022,20,Ohio State
+21,Christian Braun,2022,21,Kansas
+22,Walker Kessler,2022,22,Auburn
+23,David Roddy,2022,23,Colorado State
+24,MarJon Beauchamp,2022,24,
+25,Blake Wesley,2022,25,Notre Dame
+26,Wendell Moore Jr.,2022,26,Duke
+27,Nikola Jović,2022,27,
+28,Patrick Baldwin Jr.,2022,28,UW-Milwaukee
+29,TyTy Washington Jr.,2022,29,Kentucky
+30,Peyton Watson,2022,30,UCLA
+31,Andrew Nembhard,2022,31,Gonzaga
+32,Caleb Houstan,2022,32,Michigan
+33,Christian Koloko,2022,33,Arizona
+34,Jaylin Williams,2022,34,Arkansas
+35,Max Christie,2022,35,Michigan State
+36,Gabriele Procida,2022,36,
+37,Jaden Hardy,2022,37,
+38,Kennedy Chandler,2022,38,Tennessee
+39,Khalifa Diop,2022,39,
+40,Bryce McGowens,2022,40,Nebraska
+41,E.J. Liddell,2022,41,Ohio State
+42,Trevor Keels,2022,42,Duke
+43,Moussa Diabaté,2022,43,Michigan
+44,Ryan Rollins,2022,44,Toledo
+45,Josh Minott,2022,45,Memphis
+46,Ismael Kamagate,2022,46,
+47,Vince Williams Jr.,2022,47,VCU
+48,Kendall Brown,2022,48,Baylor
+49,Isaiah Mobley,2022,49,USC
+50,Matteo Spagnolo,2022,50,
+51,Tyrese Martin,2022,51,UConn
+52,Karlo Matković,2022,52,
+53,JD Davison,2022,53,Alabama
+54,Yannick Nzosa,2022,54,
+55,Gui Santos,2022,55,
+56,Luke Travers,2022,56,
+57,Jabari Walker,2022,57,Colorado
+58,Hugo Besson,2022,58,
+1,Victor Wembanyama,2023,1,
+2,Brandon Miller,2023,2,Alabama
+3,Scoot Henderson,2023,3,
+4,Amen Thompson,2023,4,
+5,Ausar Thompson,2023,5,
+6,Anthony Black,2023,6,Arkansas
+7,Bilal Coulibaly,2023,7,
+8,Jarace Walker,2023,8,Houston
+9,Taylor Hendricks,2023,9,Central Florida
+10,Cason Wallace,2023,10,Kentucky
+11,Jett Howard,2023,11,Michigan
+12,Dereck Lively II,2023,12,Duke
+13,Gradey Dick,2023,13,Kansas
+14,Jordan Hawkins,2023,14,UConn
+15,Kobe Bufkin,2023,15,Michigan
+16,Keyonte George,2023,16,Baylor
+17,Jalen Hood-Schifino,2023,17,Indiana
+18,Jaime Jaquez Jr.,2023,18,UCLA
+19,Brandin Podziemski,2023,19,Santa Clara
+20,Cam Whitmore,2023,20,Villanova
+21,Noah Clowney,2023,21,Alabama
+22,Dariq Whitehead,2023,22,Duke
+23,Kris Murray,2023,23,Iowa
+24,Olivier-Maxence Prosper,2023,24,Marquette
+25,Marcus Sasser,2023,25,Houston
+26,Ben Sheppard,2023,26,Belmont
+27,Nick Smith Jr.,2023,27,Arkansas
+28,Brice Sensabaugh,2023,28,Ohio State
+29,Julian Strawther,2023,29,Gonzaga
+30,Kobe Brown,2023,30,Missouri
+31,James Nnaji,2023,31,
+32,Jalen Pickett,2023,32,Penn State
+33,Leonard Miller,2023,33,
+34,Colby Jones,2023,34,Xavier
+35,Julian Phillips,2023,35,Tennessee
+36,Andre Jackson Jr.,2023,36,UConn
+37,Hunter Tyson,2023,37,Clemson
+38,Jordan Walsh,2023,38,Arkansas
+39,Mouhamed Gueye,2023,39,Washington State
+40,Maxwell Lewis,2023,40,Pepperdine
+41,Amari Bailey,2023,41,UCLA
+42,Tristan Vukcevic,2023,42,
+43,Rayan Rupert,2023,43,
+44,Sidy Cissoko,2023,44,
+45,GG Jackson II,2023,45,South Carolina
+46,Seth Lundy,2023,46,Penn State
+47,Mojave King,2023,47,
+48,Jordan Miller,2023,48,Miami (FL)
+49,Emoni Bates,2023,49,Eastern Michigan
+50,Keyontae Johnson,2023,50,Kansas State
+51,Jalen Wilson,2023,51,Kansas
+52,Toumani Camara,2023,52,Dayton
+53,Jaylen Clark,2023,53,UCLA
+54,Jalen Slawson,2023,54,Furman University
+55,Isaiah Wong,2023,55,Miami (FL)
+56,Tarik Biberovic,2023,56,
+57,Trayce Jackson-Davis,2023,57,Indiana
+58,Chris Livingston,2023,58,Kentucky
+1,Zaccharie Risacher,2024,1,
+2,Alex Sarr,2024,2,
+3,Reed Sheppard,2024,3,Kentucky
+4,Stephon Castle,2024,4,UConn
+5,Ron Holland,2024,5,
+6,Tidjane Salaün,2024,6,
+7,Donovan Clingan,2024,7,UConn
+8,Rob Dillingham,2024,8,Kentucky
+9,Zach Edey,2024,9,Purdue
+10,Cody Williams,2024,10,Colorado
+11,Matas Buzelis,2024,11,
+12,Nikola Topić,2024,12,
+13,Devin Carter,2024,13,Providence
+14,Bub Carrington,2024,14,Pitt
+15,Kel'el Ware,2024,15,Indiana
+16,Jared McCain,2024,16,Duke
+17,Dalton Knecht,2024,17,Tennessee
+18,Tristan Da Silva,2024,18,Colorado
+19,Ja'Kobe Walter,2024,19,Baylor
+20,Jaylon Tyson,2024,20,California
+21,Yves Missi,2024,21,Baylor
+22,DaRon Holmes,2024,22,Dayton
+23,AJ Johnson,2024,23,
+24,Kyshawn George,2024,24,Miami (FL)
+25,Pacôme Dadiet,2024,25,
+26,Dillon Jones,2024,26,Weber State
+27,Terrence Shannon Jr.,2024,27,Illinois
+28,Ryan Dunn,2024,28,Virginia
+29,Isaiah Collier,2024,29,USC
+30,Baylor Scheierman,2024,30,Creighton
+31,Jonathan Mogbo,2024,31,San Francisco
+32,Kyle Filipowski,2024,32,Duke
+33,Tyler Smith,2024,33,
+34,Tyler Kolek,2024,34,Marquette
+35,Johnny Furphy,2024,35,Kansas
+36,Juan Nunez,2024,36,
+37,Bobi Klintman,2024,37,
+38,Ajay Mitchell,2024,38,UC Santa Barbara
+39,Jaylen Wells,2024,39,Washington State
+40,Oso Ighodaro,2024,40,Marquette
+41,Adem Bona,2024,41,UCLA
+42,KJ Simpson,2024,42,Colorado
+43,Nikola Djurisic,2024,43,
+44,Pelle Larsson,2024,44,Arizona
+45,Jamal Shead,2024,45,Houston
+46,Cam Christie,2024,46,Minnesota
+47,Antonio Reeves,2024,47,Kentucky
+48,Harrison Ingram,2024,48,UNC
+49,Tristen Newton,2024,49,UConn
+50,Enrique Freeman,2024,50,University of Akron
+51,Melvin Ajinça,2024,51,
+52,Quinten Post,2024,52,Boston College
+53,Cam Spencer,2024,53,UConn
+54,Anton Watson,2024,54,Gonzaga
+55,Bronny James,2024,55,USC
+56,Kevin McCullar Jr.,2024,56,Kansas
+57,Ulrich Chomche,2024,57,
+58,Ariel Hukporti,2024,58,
+1,Cooper Flagg,2025,1,Duke
+2,Dylan Harper,2025,2,Rutgers University
+3,VJ Edgecombe,2025,3,Baylor
+4,Kon Knueppel,2025,4,Duke
+5,Ace Bailey,2025,5,Rutgers University
+6,Tre Johnson,2025,6,Texas
+7,Jeremiah Fears,2025,7,Oklahoma
+8,Egor Dёmin,2025,8,BYU
+9,Collin Murray-Boyles,2025,9,South Carolina
+10,Khaman Maluach,2025,10,Duke
+11,Cedric Coward,2025,11,Washington State
+12,Noa Essengue,2025,12,
+13,Derik Queen,2025,13,Maryland
+14,Carter Bryant,2025,14,Arizona
+15,Thomas Sorber,2025,15,Georgetown
+16,Yang Hansen,2025,16,
+17,Joan Beringer,2025,17,
+18,Walter Clayton,2025,18,Florida
+19,Nolan Traoré,2025,19,
+20,Kasparas Jakučionis,2025,20,Illinois
+21,Will Riley,2025,21,Illinois
+22,Drake Powell,2025,22,UNC
+23,Asa Newell,2025,23,Georgia
+24,Nique Clifford,2025,24,Colorado State
+25,Jase Richardson,2025,25,Michigan State
+26,Ben Saraf,2025,26,
+27,Danny Wolf,2025,27,Michigan
+28,Hugo González,2025,28,
+29,Liam McNeeley,2025,29,UConn
+30,Yanic Konan Niederhäuser,2025,30,Penn State
+31,Rasheer Fleming,2025,31,Saint Joseph's
+32,Noah Penda,2025,32,
+33,Sion James,2025,33,Duke
+34,Ryan Kalkbrenner,2025,34,Creighton
+35,Johni Broome,2025,35,Auburn
+36,Adou Thiero,2025,36,Arkansas
+37,Chaz Lanier,2025,37,Tennessee
+38,Kam Jones,2025,38,Marquette
+39,Alijah Martin,2025,39,Florida
+40,Micah Peavy,2025,40,Georgetown
+41,Koby Brea,2025,41,Kentucky
+42,Maxime Raynaud,2025,42,Stanford
+43,Jamir Watkins,2025,43,Florida State
+44,Brooks Barnhizer,2025,44,Northwestern
+45,Rocco Zikarsky,2025,45,
+46,Amari Williams,2025,46,Kentucky
+47,Bogoljub Markovic,2025,47,
+48,Javon Small,2025,48,West Virginia
+49,Tyrese Proctor,2025,49,Duke
+50,Kobe Sanders,2025,50,Nevada
+51,Mohamed Diawara,2025,51,
+52,Alex Toohey,2025,52,
+53,John Tonje,2025,53,Wisconsin
+54,Taelon Peter,2025,54,Liberty
+55,Lachlan Olbrich,2025,55,
+56,Will Richard,2025,56,Florida
+57,Max Shulga,2025,57,VCU
+58,Saliou Niang,2025,58,
+59,Jahmai Mashack,2025,59,Tennessee
+1,AJ Dybantsa,2026,1,BYU
+2,Darryn Peterson,2026,2,Kansas
+3,Cameron Boozer,2026,3,Duke
+4,Caleb Wilson,2026,4,UNC
+5,Keaton Wagler,2026,5,Illinois
+6,Mikel Brown Jr.,2026,6,Louisville
+7,Darius Acuff Jr.,2026,7,Arkansas
+8,Kingston Flemings,2026,8,Houston
+9,Morez Johnson Jr.,2026,9,Michigan
+10,Brayden Burries,2026,10,Arizona
+11,Yaxel Lendeborg,2026,11,Michigan
+12,Aday Mara,2026,12,Michigan
+13,Nate Ament,2026,13,Tennessee
+14,Hannes Steinbach,2026,14,Washington
+15,Dailyn Swain,2026,15,Texas
+16,Bennett Stirtz,2026,16,Iowa
+17,Ebuka Okorie,2026,17,Stanford
+18,Christian Anderson Jr.,2026,18,Texas Tech
+19,Allen Graves,2026,19,Santa Clara
+20,Jayden Quaintance,2026,20,Kentucky
+21,Karim López,2026,21,
+22,Labaron Philon Jr.,2026,22,Alabama
+23,Zuby Ejiofor,2026,23,St. John's
+24,Cameron Carr,2026,24,Baylor
+25,Sergio de Larrea,2026,25,
+26,Tarris Reed Jr.,2026,26,UConn
+27,Chris Cenac Jr.,2026,27,Houston
+28,Joshua Jefferson,2026,28,Iowa State
+29,Alex Karaban,2026,29,UConn
+30,Koa Peat,2026,30,Arizona
+31,Bruce Thornton,2026,31,Ohio State
+32,Richie Saunders,2026,32,BYU
+33,Isaiah Evans,2026,33,Duke
+34,Meleek Thomas,2026,34,Arkansas
+35,Trevon Brazile,2026,35,Arkansas
+36,Baba Miller,2026,36,Cincinnati
+37,Ryan Conwell,2026,37,Louisville
+38,Braden Smith,2026,38,Purdue
+39,Jack Kayil,2026,39,
+40,Dillon Mitchell,2026,40,St. John's
+41,Otega Oweh,2026,41,Kentucky
+42,Ja'Kobi Gillespie,2026,42,Tennessee
+43,Tyler Bilodeau,2026,43,UCLA
+44,Maliq Brown,2026,44,Duke
+45,Emanuel Sharp,2026,45,Houston
+46,Felix Okpara,2026,46,Tennessee
+47,Tyler Nickel,2026,47,Vanderbilt
+48,Tobi Lawal,2026,48,Virginia Tech
+49,Bryce Hopkins,2026,49,St. John's
+50,Jaden Bradley,2026,50,Arizona
+51,Izaiyah Nelson,2026,51,South Florida
+52,Henri Veesaar,2026,52,UNC
+53,Ugonna Onyenso,2026,53,Virginia
+54,Lajae Jones,2026,54,Florida State
+55,Nick Martinelli,2026,55,Northwestern
+56,Vsevolod Ishchenko,2026,56,
+57,Narcisse Ngoy,2026,57,
+58,Jaron Pierre Jr.,2026,58,SMU
+59,Trey Kaufman-Renn,2026,59,Purdue
+60,Malique Lewis,2026,60,
